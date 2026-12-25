@@ -2,7 +2,7 @@
 
 **Viewership and content analytics on Netflix's official Top 10 data**, covering global charts and 90+ countries and refreshed automatically every week, plus an analysis of the Netflix catalog.
 
-🔗 **Live dashboard:** `<add your Streamlit link>`
+🔗 **Live dashboard:** https://netflix-analyticsss.streamlit.app/
 
 ![dashboard](docs/dashboard.png)
 
